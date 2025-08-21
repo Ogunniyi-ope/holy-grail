@@ -1,0 +1,43 @@
+body{
+    background: whitesmoke;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif;
+
+}
+header,footer{
+    text-align: center;
+    background: tomato;
+    color: white;
+    padding: 1rem;
+}
+.container{
+    flex: 1;
+    display: flex;
+}
+aside{
+    background-color: #f4f4f4;
+    width: 200px;
+    height: 500px;
+    padding: 1rem;
+}
+main{
+    flex: 1;
+    padding: 1rem;
+    background: white;
+}
+li{
+    list-style: none;
+}
+.content{
+    margin: 10px;
+    padding: 5px;
+    
+}
+.content .list{
+    margin-bottom: 20px;
+    color: white;
+    font-family: sans-serif;
+
+}
